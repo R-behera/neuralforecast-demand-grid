@@ -1,0 +1,117 @@
+{
+  "slug": "neuralforecast-demand-grid",
+  "title": "NeuralForecast Demand Grid",
+  "project_type": "ml",
+  "domain": "Neural Forecasting",
+  "summary": "Turn scalable neural forecasting into a demand grid surface with per-segment model comparisons and planning-friendly summaries.",
+  "tags": [
+    "neuralforecast",
+    "forecasting",
+    "retail",
+    "timeseries"
+  ],
+  "accent": "#c82c6f",
+  "secondary_accent": "#392ca9",
+  "dashboard_metrics": [
+    {
+      "label": "Model Lift",
+      "value": "62%",
+      "delta": "+6.4%"
+    },
+    {
+      "label": "Serving P95",
+      "value": "161ms",
+      "delta": "-12ms"
+    },
+    {
+      "label": "Data Freshness",
+      "value": "5h",
+      "delta": "steady"
+    }
+  ],
+  "sample_features": {
+    "engagement_score": 113,
+    "tenure_days": 303,
+    "payment_miss_count": 3,
+    "segment": "consumer",
+    "priority_flag": true
+  },
+  "sample_metrics": {
+    "acquisition": 64.7,
+    "activation": 57.5,
+    "retention": 66.4,
+    "revenue": 115.9
+  },
+  "knowledge_base": [
+    "NeuralForecast Demand Grid is positioned as a Neural Forecasting starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.",
+    "The primary value proposition is: Turn scalable neural forecasting into a demand grid surface with per-segment model comparisons and planning-friendly summaries.",
+    "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.",
+    "Typical stakeholders include analytics, operations, product, and leadership teams working on neuralforecast, forecasting, retail, timeseries.",
+    "Source paper: NeuralForecast",
+    "Official repo: https://github.com/Nixtla/neuralforecast",
+    "Production differentiation focus: Turn upstream neural forecasting capabilities into a production-style application with operations-facing workflows.; Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.; Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
+  ],
+  "research_key": "neuralforecast-demand-grid",
+  "research_score": 9.64,
+  "paper_title": "NeuralForecast",
+  "paper_url": "https://github.com/Nixtla/neuralforecast",
+  "repo_url": "https://github.com/Nixtla/neuralforecast",
+  "repo_org": "Nixtla",
+  "why_high_score": [
+    "Official or primary upstream repo with 4050 GitHub stars.",
+    "Active maintenance signal with recent push at 2026-04-15T20:49:40Z.",
+    "Scalable and user friendly neural :brain: forecasting algorithms."
+  ],
+  "differentiation_hooks": [
+    "Turn upstream neural forecasting capabilities into a production-style application with operations-facing workflows.",
+    "Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.",
+    "Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
+  ],
+  "app_archetype": "planner",
+  "ui_profile": {
+    "layout": "stack",
+    "surface": "mist",
+    "font_stack": "\"DM Sans\", \"Segoe UI\", sans-serif",
+    "radius": 24,
+    "shadow": 60,
+    "eyebrow_style": "soft",
+    "module_columns": 2,
+    "hero_align": "left",
+    "headline_mode": "normal"
+  },
+  "app_modules": [
+    {
+      "label": "Scenario 01",
+      "title": "Forecast Input Studio",
+      "description": "Model a planning scenario from the primary business and operational levers.",
+      "endpoint": "/score",
+      "input_mode": "json",
+      "cta": "Run Scenario",
+      "prefill": "{\n  \"features\": {\n    \"engagement_score\": 113,\n    \"tenure_days\": 303,\n    \"payment_miss_count\": 3,\n    \"segment\": \"consumer\",\n    \"priority_flag\": true\n  }\n}",
+      "hint": "Forecast confidence and planning band will appear here.",
+      "span": "normal"
+    },
+    {
+      "label": "Scenario 02",
+      "title": "Variance Explorer",
+      "description": "Explain how actual metrics differ from the expected planning baseline.",
+      "endpoint": "/analyze",
+      "input_mode": "json",
+      "cta": "Analyze Variance",
+      "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 64.7,\n    \"activation\": 57.5,\n    \"retention\": 66.4,\n    \"revenue\": 115.9\n  },\n  \"baseline\": {\n    \"acquisition\": 59.52,\n    \"activation\": 52.9,\n    \"retention\": 61.09,\n    \"revenue\": 106.63\n  }\n}",
+      "hint": "Variance summary and largest movement will appear here.",
+      "span": "wide"
+    },
+    {
+      "label": "Scenario 03",
+      "title": "Planning Memo",
+      "description": "Turn raw scenario inputs into a concise operational recommendation.",
+      "endpoint": "/recommend",
+      "input_mode": "json",
+      "cta": "Draft Memo",
+      "prefill": "{\n  \"prompt\": \"Recommend the next best action for NeuralForecast Demand Grid.\",\n  \"features\": {\n    \"engagement_score\": 113,\n    \"tenure_days\": 303,\n    \"payment_miss_count\": 3,\n    \"segment\": \"consumer\",\n    \"priority_flag\": true\n  },\n  \"metrics\": {\n    \"acquisition\": 64.7,\n    \"activation\": 57.5,\n    \"retention\": 66.4,\n    \"revenue\": 115.9\n  }\n}",
+      "hint": "Decision memo and next steps will appear here.",
+      "span": "normal"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "upstream": {
+    "owner": "Nixtla",
+    "repo": "neuralforecast",
+    "source_url": "https://github.com/Nixtla/neuralforecast",
+    "local_path": "/Users/Rb/Documents/LLM based projects /sources/Nixtla__neuralforecast",
+    "branch": "main",
+    "default_branch": "main",
+    "commit": "9400a1bf66e1f7aee87c273c52eabf5a28a8abc0",
+    "fork_requested": false,
+    "fork_result": ""
+  },
+  "audit": {
+    "file_count": 376,
+    "text_file_count": 200,
+    "top_suffixes": [
+      [
+        ".py",
+        128
+      ],
+      [
+        ".png",
+        108
+      ],
+      [
+        ".md",
+        49
+      ],
+      [
+        ".ipynb",
+        41
+      ],
+      [
+        ".yml",
+        14
+      ],
+      [
+        "<none>",
+        13
+      ],
+      [
+        ".pkl",
+        6
+      ],
+      [
+        ".yaml",
+        4
+      ]
+    ],
+    "style_counts": {
+      "other": 181,
+      "PascalCase": 8,
+      "hidden": 12,
+      "snake_case": 164,
+      "kebab-case": 9,
+      "camelCase": 2
+    },
+    "token_hits": {
+      "TODO": [
+        "neuralforecast/core.py",
+        "neuralforecast/tsdataset.py",
+        "neuralforecast/losses/pytorch.py",
+        "neuralforecast/common/_base_model.py",
+        "neuralforecast/common/_modules.py"
+      ]
+    },
+    "findings": [
+      "No container packaging signal detected, which makes demos and deployment less portable.",
+      "Mixed filename conventions detected: PascalCase, kebab-case, snake_case.",
+      "Open maintenance markers detected: TODO in 5 file(s).",
+      "Large files that may benefit from decomposition: neuralforecast/losses/pytorch.py (3340 lines), neuralforecast/auto.py (2714 lines), neuralforecast/common/_base_model.py (2701 lines)."
+    ],
+    "strengths": [
+      "Repository has a top-level README.",
+      "Repository exposes a dedicated docs surface.",
+      "Repository appears to include a test surface.",
+      "Repository has GitHub Actions or another CI entry point."
+    ],
+    "largest_files": [
+      "neuralforecast/losses/pytorch.py (3340 lines)",
+      "neuralforecast/auto.py (2714 lines)",
+      "neuralforecast/common/_base_model.py (2701 lines)"
+    ],
+    "has_tests": true,
+    "has_docs": true,
+    "has_ci": true,
+    "has_docker": false
+  }
+}

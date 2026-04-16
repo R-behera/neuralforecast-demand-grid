@@ -1,0 +1,15 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuralforecast-demand-grid"
+version = "0.1.0"
+description = "Turn scalable neural forecasting into a demand grid surface with per-segment model comparisons and planning-friendly summaries."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
