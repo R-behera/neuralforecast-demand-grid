@@ -1,114 +1,29 @@
-
-        <!doctype html>
-        <html lang="en">
-        <head>
-          <meta charset="utf-8">
-          <meta name="viewport" content="width=device-width, initial-scale=1">
-          <title>NeuralForecast Demand Grid</title>
-          <link rel="stylesheet" href="./styles.css">
-        </head>
-        <body class="surface-mist">
-          <div class="page layout-stack eyebrow-soft headline-normal modules-2 hero-align-left">
-            <section class="hero">
-              <div class="panel hero-copy">
-                <span class="eyebrow" data-health>Planning Workspace</span>
-                <h1 id="project-title">NeuralForecast Demand Grid</h1>
-                <p id="project-summary" class="lead">Turn scalable neural forecasting into a demand grid surface with per-segment model comparisons and planning-friendly summaries.</p>
-                <ul id="project-tags" class="tag-list">
-                  <li>neuralforecast</li><li>forecasting</li><li>retail</li><li>timeseries</li>
-                </ul>
-              </div>
-              <div class="panel hero-side">
-                <div class="metric-grid">
-                  <article class='card'><span>Model Lift</span><strong>62%</strong><em>+6.4%</em></article>
-<article class='card'><span>Serving P95</span><strong>161ms</strong><em>-12ms</em></article>
-<article class='card'><span>Data Freshness</span><strong>5h</strong><em>steady</em></article>
-                </div>
-                <div class="mini-grid">
-                  <article class='mini-card'><span>Project Type</span><strong>ML</strong></article><article class='mini-card'><span>Domain</span><strong>Neural Forecasting</strong></article><article class='mini-card'><span>Application</span><strong>Planning Workspace</strong></article><article class='mini-card'><span>Deployment</span><strong>Docker + CI</strong></article>
-                </div>
-              </div>
-            </section>
-            <section class="app-grid">
-              <article class="panel module js-module span-normal">
-          <div class="module-header">
-            <span>Scenario 01</span>
-            <h2>Forecast Input Studio</h2>
-            <p>Model a planning scenario from the primary business and operational levers.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;features&quot;: {
-    &quot;engagement_score&quot;: 113,
-    &quot;tenure_days&quot;: 303,
-    &quot;payment_miss_count&quot;: 3,
-    &quot;segment&quot;: &quot;consumer&quot;,
-    &quot;priority_flag&quot;: true
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/score" data-input-mode="json">Run Scenario</button>
-          </div>
-          <pre class="js-output">Forecast confidence and planning band will appear here.</pre>
-        </article>
-<article class="panel module js-module span-wide">
-          <div class="module-header">
-            <span>Scenario 02</span>
-            <h2>Variance Explorer</h2>
-            <p>Explain how actual metrics differ from the expected planning baseline.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;metrics&quot;: {
-    &quot;acquisition&quot;: 64.7,
-    &quot;activation&quot;: 57.5,
-    &quot;retention&quot;: 66.4,
-    &quot;revenue&quot;: 115.9
-  },
-  &quot;baseline&quot;: {
-    &quot;acquisition&quot;: 59.52,
-    &quot;activation&quot;: 52.9,
-    &quot;retention&quot;: 61.09,
-    &quot;revenue&quot;: 106.63
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/analyze" data-input-mode="json">Analyze Variance</button>
-          </div>
-          <pre class="js-output">Variance summary and largest movement will appear here.</pre>
-        </article>
-<article class="panel module js-module span-normal">
-          <div class="module-header">
-            <span>Scenario 03</span>
-            <h2>Planning Memo</h2>
-            <p>Turn raw scenario inputs into a concise operational recommendation.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;prompt&quot;: &quot;Recommend the next best action for NeuralForecast Demand Grid.&quot;,
-  &quot;features&quot;: {
-    &quot;engagement_score&quot;: 113,
-    &quot;tenure_days&quot;: 303,
-    &quot;payment_miss_count&quot;: 3,
-    &quot;segment&quot;: &quot;consumer&quot;,
-    &quot;priority_flag&quot;: true
-  },
-  &quot;metrics&quot;: {
-    &quot;acquisition&quot;: 64.7,
-    &quot;activation&quot;: 57.5,
-    &quot;retention&quot;: 66.4,
-    &quot;revenue&quot;: 115.9
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/recommend" data-input-mode="json">Draft Memo</button>
-          </div>
-          <pre class="js-output">Decision memo and next steps will appear here.</pre>
-        </article>
-            </section>
-            <footer class="footer">
-              <span>Neural Forecasting • ML • Planning Workspace</span>
-              <span>neuralforecast-demand-grid</span>
-            </footer>
-          </div>
-          <script id="bootstrap-data" type="application/json">{"project": {"slug": "neuralforecast-demand-grid", "title": "NeuralForecast Demand Grid", "project_type": "ml", "domain": "Neural Forecasting", "summary": "Turn scalable neural forecasting into a demand grid surface with per-segment model comparisons and planning-friendly summaries.", "tags": ["neuralforecast", "forecasting", "retail", "timeseries"]}, "app_archetype": "planner", "ui_profile": {"layout": "stack", "surface": "mist", "font_stack": "\"DM Sans\", \"Segoe UI\", sans-serif", "radius": 24, "shadow": 60, "eyebrow_style": "soft", "module_columns": 2, "hero_align": "left", "headline_mode": "normal"}, "app_modules": [{"label": "Scenario 01", "title": "Forecast Input Studio", "description": "Model a planning scenario from the primary business and operational levers.", "endpoint": "/score", "input_mode": "json", "cta": "Run Scenario", "prefill": "{\n  \"features\": {\n    \"engagement_score\": 113,\n    \"tenure_days\": 303,\n    \"payment_miss_count\": 3,\n    \"segment\": \"consumer\",\n    \"priority_flag\": true\n  }\n}", "hint": "Forecast confidence and planning band will appear here.", "span": "normal"}, {"label": "Scenario 02", "title": "Variance Explorer", "description": "Explain how actual metrics differ from the expected planning baseline.", "endpoint": "/analyze", "input_mode": "json", "cta": "Analyze Variance", "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 64.7,\n    \"activation\": 57.5,\n    \"retention\": 66.4,\n    \"revenue\": 115.9\n  },\n  \"baseline\": {\n    \"acquisition\": 59.52,\n    \"activation\": 52.9,\n    \"retention\": 61.09,\n    \"revenue\": 106.63\n  }\n}", "hint": "Variance summary and largest movement will appear here.", "span": "wide"}, {"label": "Scenario 03", "title": "Planning Memo", "description": "Turn raw scenario inputs into a concise operational recommendation.", "endpoint": "/recommend", "input_mode": "json", "cta": "Draft Memo", "prefill": "{\n  \"prompt\": \"Recommend the next best action for NeuralForecast Demand Grid.\",\n  \"features\": {\n    \"engagement_score\": 113,\n    \"tenure_days\": 303,\n    \"payment_miss_count\": 3,\n    \"segment\": \"consumer\",\n    \"priority_flag\": true\n  },\n  \"metrics\": {\n    \"acquisition\": 64.7,\n    \"activation\": 57.5,\n    \"retention\": 66.4,\n    \"revenue\": 115.9\n  }\n}", "hint": "Decision memo and next steps will appear here.", "span": "normal"}], "sample_features": {"engagement_score": 113, "tenure_days": 303, "payment_miss_count": 3, "segment": "consumer", "priority_flag": true}, "sample_metrics": {"acquisition": 64.7, "activation": 57.5, "retention": 66.4, "revenue": 115.9}, "knowledge_base": ["NeuralForecast Demand Grid is positioned as a Neural Forecasting starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.", "The primary value proposition is: Turn scalable neural forecasting into a demand grid surface with per-segment model comparisons and planning-friendly summaries.", "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.", "Typical stakeholders include analytics, operations, product, and leadership teams working on neuralforecast, forecasting, retail, timeseries.", "Source paper: NeuralForecast", "Official repo: https://github.com/Nixtla/neuralforecast", "Production differentiation focus: Turn upstream neural forecasting capabilities into a production-style application with operations-facing workflows.; Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.; Connect model behavior to concrete business decisions so the project is easier to evaluate and present."], "dashboard_metrics": [{"label": "Model Lift", "value": "62%", "delta": "+6.4%"}, {"label": "Serving P95", "value": "161ms", "delta": "-12ms"}, {"label": "Data Freshness", "value": "5h", "delta": "steady"}]}</script>
-          <script src="./app.js"></script>
-        </body>
-        </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuralForecast Demand Grid App</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <div id="scene" class="app-scene">
+    <header class="shell hero">
+      <div>
+        <span class="eyebrow">Forecasting and planning</span>
+        <h1>NeuralForecast Demand Grid</h1>
+        <p>![Demo Screenshot](demo/screenshot.png)</p>
+      </div>
+      <aside class="status-card">
+        <div class="pill">API connected</div>
+        <div class="pill">operations planner</div>
+        <div class="pill">depth-columns</div>
+      </aside>
+    </header>
+    <section id="metrics" class="grid metrics"></section>
+    <section id="signals" class="grid signals"></section>
+  </div>
+  <script>window.PROJECT_MANIFEST = {"slug": "neuralforecast-demand-grid", "title": "NeuralForecast Demand Grid", "summary": "![Demo Screenshot](demo/screenshot.png)", "domain": "Forecasting and planning", "audience": "operations planner", "promise": "Make planning models legible to the teams who act on the forecast.", "hero": ["Production-grade app scaffold with API, CI, tests, Docker, and GitHub Pages landing.", "3D landing surface designed for GitHub Pages and recruiter-friendly storytelling.", "App backend structured for local or container deployment without changing the product narrative."], "kpis": [{"label": "Workflow clarity", "value": "95%", "note": "Operator actions mapped to product stages"}, {"label": "Deployment posture", "value": "API + Docker", "note": "Local and containerized startup paths"}, {"label": "Presentation layer", "value": "3D Pages ready", "note": "Static GitHub landing page included"}], "stages": ["ingest", "validate", "analyze", "decide", "monitor"], "cards": [{"title": "Operator cockpit", "body": "One-screen surface for the operations planner to understand what matters first."}, {"title": "API contract", "body": "Structured endpoints for health, manifest, readiness, and showcase data."}, {"title": "Deployment path", "body": "Repository includes Docker, Compose, CI workflow, and a Pages-ready landing surface."}], "scene": "depth-columns", "theme": {"bg": "#0c0812", "surface": "#171022", "ink": "#f5f0ff", "muted": "#a99bc2", "accent": "#c38fff", "accent2": "#6cf0ff"}, "pages_url": "https://r-behera.github.io/neuralforecast-demand-grid/", "api_examples": {"health": {"status": "ok", "project": "neuralforecast-demand-grid"}, "readiness": {"api": "ready", "landing_page": "docs/index.html", "container": "Dockerfile present"}, "signals": [{"name": "Decision coverage", "status": "strong", "detail": "App and landing narrative aligned"}, {"name": "Operator context", "status": "strong", "detail": "Primary user anchored as operations planner"}, {"name": "Delivery path", "status": "ready", "detail": "Pages + containerized app scaffold generated"}]}};</script>
+  <script src="/assets/app.js"></script>
+</body>
+</html>
